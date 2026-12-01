@@ -15,7 +15,7 @@ java {
 
 dependencies {
     // Processing: drawing, windows, saving frames
-    implementation("org.processing:core:4.5.7")
+    implementation("org.processing:core:4.5.8")
 
     testImplementation(platform("org.junit:junit-bom:5.12.2"))
     testImplementation("org.junit.jupiter:junit-jupiter")
